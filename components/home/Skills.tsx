@@ -77,8 +77,8 @@ const CMDS: Cmd[] = [
     c: "base",
     f: "--tecnica",
     k: "var(--muted)",
-    r: ["HTML · CSS · JavaScript · React · TypeScript"],
-    note: "// para entender lo que se construye. Ya no programo: diseño.",
+    r: ["HTML · CSS · JavaScript · PHP · React · TypeScript"],
+    note: "// para entender lo que se construye. Diseño primero; si hace falta, lo llevo a producción.",
   },
   {
     c: "formacion",

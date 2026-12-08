@@ -21,13 +21,30 @@ type Job = {
 
 const JOBS: Job[] = [
   {
+    co: "CIS Express",
+    role: "UX/UI, Web & Marketing Designer",
+    d: "NOV 2026 – HOY",
+    sub: "FREELANCE · AGENTE DE WESTERN UNION",
+    k: "var(--lime)",
+    kl: "var(--lime-l)",
+    recent: true,
+    p: "Diseño e implementación del sitio y los mailings de una red de envíos de dinero en 6 países de Latinoamérica.",
+    cases: [],
+    m: [
+      "Audité 175 páginas de dos sitios y prioricé 173 hallazgos por impacto y esfuerzo.",
+      "Rediseñé las plantillas de mailing a partir de clics reales y gestiono las campañas por país.",
+      "Rediseñé el sitio de Bolivia según el regulador financiero: contenido, responsive, paleta y animaciones.",
+      "Armé un design system en Figma para mails y banners.",
+      "Implemento con IA lo que diseño y lo publico: la home quedó un 80% más liviana.",
+    ],
+  },
+  {
     co: "QR Solutions",
     role: "UX/UI Designer",
     d: "FEB 2026 – OCT 2026",
     sub: "PARTNER TECNOLÓGICO DE RE/MAX",
     k: "var(--blue)",
     kl: "var(--blue-t)",
-    recent: true,
     p: "Diseño para la suite de RE/MAX en Latinoamérica: web pública, CRM, módulos regionales y tableros para agentes.",
     cases: [["QR IA", "qr"]],
     m: [
@@ -193,8 +210,8 @@ export default function Experience() {
         <div className="cv" data-reveal="">
           <div>
             <small>CURRÍCULUM</small>
-            <h3>Todo esto, en una página para imprimir</h3>
-            <p>PDF actualizado a octubre de 2026.</p>
+            <h3>Todo esto, en un PDF para descargar</h3>
+            <p>Actualizado a diciembre de 2026.</p>
           </div>
           <a className="btn" href={CV_URL} target="_blank" rel="noopener">
             DESCARGAR CV ↓

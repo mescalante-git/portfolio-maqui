@@ -125,7 +125,7 @@ export default function About() {
               Empecé en IT probando software y programando en Mercado Libre. Ahí descubrí que del lado del diseño soy
               mucho más creativa: me gusta entender qué necesita la gente y hacerle la vida más fácil.
               <br />
-              <strong>Desde 2024 me dedico sólo a diseñar.</strong>
+              <strong>Desde 2024 me enfoco en diseño.</strong>
             </p>
             <div className="tl pre" ref={tlRef} aria-label="Recorrido">
               <div className="tl-track">
@@ -146,7 +146,7 @@ export default function About() {
         </div>
         <div className="ab-gv">
           <p className="ab-k" data-reveal="">
-            Ya no programo, pero el código me dejó tres cosas que uso todos los días:
+            Hoy diseño, y el código me dejó tres cosas que uso todos los días:
           </p>
           <div className="gives">
             {GIVES.map((g, i) => (
